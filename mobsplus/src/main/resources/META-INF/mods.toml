@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="MIT"
+
+[[mods]]
+modId="mobsplus"
+version="${file.jarVersion}"
+displayName="Mobs Plus"
+description='''
+Делает враждебных мобов опаснее: больше здоровья, снаряжение и зачарования,
+разная скорость, слух (реакция на звуки игрока), ломание лёгких блоков и дверей.
+'''
+
+[[dependencies.mobsplus]]
+    modId="forge"
+    mandatory=true
+    versionRange="[36,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.mobsplus]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.16.5,1.17)"
+    ordering="NONE"
+    side="BOTH"
